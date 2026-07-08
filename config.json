@@ -1,0 +1,13 @@
+{
+  "app_version": "2.1.2",
+  "github_repo": "pawitrajantra21-droid/images-viewer",
+  "base_main_file": "ImagesViewer.py",
+  "file_prefix": "ImagesViewer_V.",
+  "update_asset_names": [
+    "ImagesViewer_V.2.1.2.py",
+    "ImagesViewer.zip",
+    "ImagesViewer_release.zip"
+  ],
+  "check_updates": true,
+  "last_folder": "F:/"
+}
