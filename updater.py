@@ -19,7 +19,7 @@ APP_FILE_RE = re.compile(r"^ImagesViewer_V\.(\d+)\.(\d+)\.(\d+)\.py$", re.IGNORE
 
 def load_config() -> dict:
     defaults = {
-        "github_repo": "pawitrajantra21-droid/images-viewer",
+        "github_repo": "sitinfra08-dotcom/ImagesViewer",
         "base_main_file": "ImagesViewer.py",
         "file_prefix": "ImagesViewer_V.",
         "check_updates": True,
