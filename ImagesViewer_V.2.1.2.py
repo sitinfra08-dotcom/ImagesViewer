@@ -26,7 +26,7 @@ PAVE_FRAME_OFFSET      = 2
 IMAGE_EXTENSIONS = (".jpg", ".jpeg", ".png", ".bmp")
 DEVICE_CONFIGS   = {"TPL": "TPL", "LCMS": "LCMS", "XENOMATIX (future)": None}
 APP_VERSION      = "2.1.2"
-GITHUB_REPO      = "pawitrajantra21-droid/images-viewer"
+GITHUB_REPO      = "sitinfra08-dotcom/ImagesViewer"
 GITHUB_API       = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
 
 # ── Pavement table config ─────────────────────────────────────────────────────
